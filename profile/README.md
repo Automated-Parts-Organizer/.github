@@ -8,7 +8,7 @@ Select a bin on the keypad and an XY plotter brings it to the pickup station. Wh
 
 ## Project Demo
 
-[![Automated Parts Organizer Demo](https://img.youtube.com/vi/jcin6KNcXl4/hqdefault.jpg?v=2)](https://youtu.be/jcin6KNcXl4)
+[![Automated Parts Organizer Demo](https://img.youtube.com/vi/jcin6KNcXl4/maxresdefault.jpg?v=3)](https://youtu.be/jcin6KNcXl4)
 
 ▶ Click the image above to watch the full demonstration.
 
