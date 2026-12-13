@@ -6,6 +6,14 @@ Select a bin on the keypad and an XY plotter brings it to the pickup station. Wh
 
 [Motion control and RFID](https://github.com/Automated-Parts-Organizer/XY-Plotter-RFID) · [User interface and audio](https://github.com/Automated-Parts-Organizer/Keypad-LCD-Speaker) · [3D parts](https://github.com/Automated-Parts-Organizer/3D-Parts)
 
+## Project Demo
+
+[![Automated Parts Organizer Demo](https://img.youtube.com/vi/VIDEO_ID/maxresdefault.jpg)](https://youtu.be/jcin6KNcXl4)
+
+▶ Click the image above to watch the full demonstration.
+
+
+
 ## Reaching the back row
 
 The organizer stores six bins in two rows. The hook needs a clear path to reach the rear row, so a request can involve moving more than one bin.
